@@ -1,0 +1,63 @@
+# Output files
+*.out
+*.err
+*.log
+slurm-*.out
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Conda
+*.egg-info/
+.conda/
+envs/
+
+# Data
+data/
+datasets/
+*.zip
+*.tar.gz
+*.h5
+*.pkl
+*.pth
+*.ckpt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary
+tmp/
+temp/
+.cache/
+scratch/
+
+# Model outputs
+runs/
+checkpoints/
+logs/
+outputs/
+results/
+
+# Large files
+*.bin
+*.weights
+*.caffemodel
+*.npy
+*.npz
+
+# Personal
+personal/
+private/
+NOTES.md

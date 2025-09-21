@@ -1,0 +1,15 @@
+# Minimal ML Environment - Fast Installation (~2 minutes)
+# Use this for quick testing and prototyping
+
+name: ml-minimal
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch
+  - pytorch-cuda=12.1
+  - numpy
+  - pip
+  - pip:
+    - matplotlib

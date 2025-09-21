@@ -1,0 +1,38 @@
+# Full Deep Learning Environment - Complete AI/ML Stack (~8 minutes)
+# Use this for advanced deep learning and NLP projects
+
+name: dl-full
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - huggingface
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1
+  - numpy
+  - matplotlib
+  - pandas
+  - scikit-learn
+  - jupyter
+  - tqdm
+  - tensorboard
+  - opencv
+  - pillow
+  - requests
+  - pip
+  - pip:
+    - transformers
+    - datasets
+    - accelerate
+    - diffusers
+    - tokenizers
+    - wandb
+    - seaborn
+    - plotly
+    - gradio
+    - streamlit

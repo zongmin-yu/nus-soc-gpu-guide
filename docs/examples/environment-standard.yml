@@ -1,0 +1,25 @@
+# Standard ML Environment - Comprehensive ML Stack (~5 minutes)
+# Use this for most machine learning projects
+
+name: ml-standard
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1
+  - numpy
+  - matplotlib
+  - pandas
+  - scikit-learn
+  - jupyter
+  - tqdm
+  - pip
+  - pip:
+    - seaborn
+    - wandb
